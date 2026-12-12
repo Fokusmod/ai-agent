@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-init-ai-session
+      author: ai-agent
+      changes:
+        - sqlFile:
+            path: db/changelog/sql/001-init-ai-session.sql
+            relativeToChangelogFile: false
+            splitStatements: true
+            stripComments: true
+      rollback:
+        - sql:
+            sql: |
+              DROP TABLE IF EXISTS AI_SESSION_EVENT;
+              DROP TABLE IF EXISTS AI_SESSION_INDEX;
+              DROP TABLE IF EXISTS AI_SESSION;

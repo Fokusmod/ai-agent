@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: ai-agent
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ai_agent
+    username: postgres
+    password: postgres
+  liquibase:
+    enabled: true
+    change-log: classpath:/db/changelog/db/changelog-master.yaml
+  ai:
+    ollama:
+      base-url: ${OLLAMA_URL:http://localhost:11434}
+      chat:
+        options:
+          model: ${OLLAMA_MODEL:qwen3:8b}
+          temperature: 0.2
+    session:
+      repository:
+        jdbc:
+          initialize-schema: never
+
+agent:
+  jira:
+    base-url: ${JIRA_BASE_URL:}
+    token: ${JIRA_TOKEN:}
+  wiki:
+    base-url: ${WIKI_BASE_URL:}
+    token: ${WIKI_TOKEN:}
+  workspace: ${AGENT_WORKSPACE:./workspace}
