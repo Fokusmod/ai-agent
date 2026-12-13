@@ -1,2 +1,54 @@
 # Project exclude paths
 /target/
+
+# Сборка и артефакты
+*.class
+*.jar
+*.war
+*.log
+out/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.apt_generated/
+.sts4-cache/
+nbproject/
+
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.jks
+application-local.yml
+application-secret*.yml
+
+# Данные Ollama и БД, которые создаются в контейнерах и на диске
+ollama-data/
+pgdata/
+*.db
+*.sqlite
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Рабочая папка агента: содержимое чужого проекта, в git не нужно
+workspace/*
+!workspace/README.md
+
+# Claude Code / OpenCode локальные файлы
+.claude/settings.local.json
+.opencode/
