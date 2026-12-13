@@ -6,7 +6,7 @@
 
 ## Стек
 
-- Java 21, Spring Boot 4.2.0, Spring Web MVC
+- Java 25, Spring Boot 4.2.0, Spring Web MVC
 - Spring AI 2.1.0 (Ollama, Session JDBC)
 - PostgreSQL 17, Liquibase
 - Lombok, Maven, Docker
